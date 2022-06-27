@@ -28,3 +28,13 @@ Now you can create your SQL statement
 CREATE TABLE Users
 ```
 
+## ***Insert***
+
+## ***Select***
+
+## ***Update***
+
+## ***Delete***
+
+
+
