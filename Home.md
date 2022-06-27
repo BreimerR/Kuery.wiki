@@ -1,0 +1,2 @@
+# Kuery
+Is an ORM system meant to support most DBMS systems for Kotlin Multiplatform Projects. The main objective is to provide a seamless learning transition from SQL to the ORM whilst providing rich kotlin proper type checking and avoiding the pain points of SQL runtime errors.
