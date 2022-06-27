@@ -28,13 +28,31 @@ Now you can create your SQL statement
 CREATE TABLE Users
 ```
 
-## ***Insert***
+## `Insert` User / Users
+```kotlin
+INSERT INTO Users VALUES { 
+    Users.name set "Lazie"  
+    Users.age  set 1
+}
+```
 
-## ***Select***
+## `Select` User / Users
+```kotlin
+SELECT * Users WHERE true
+```
 
-## ***Update***
 
-## ***Delete***
+## `Update` Users / USers
+```kotlin
+UPDATE TABLE Users SET {
+    Users.name to "Breimer"
+} WHERE (Users.name equals "Lazie")
+```
+
+## `Delete` User / Users
+```kotlin
+DELETE * Users WHERE (Users.name equals userName)
+```
 
 
 
